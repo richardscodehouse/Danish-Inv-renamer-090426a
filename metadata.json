@@ -1,0 +1,5 @@
+{
+  "name": "090226 Danish Invoice Renamer AI",
+  "description": "An intelligent tool to automatically rename Danish PDF invoices by extracting key information like date, company name, invoice number, and total amount. Features a learning module to improve accuracy on various invoice formats.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-axA-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Danish Invoice Renamer AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#0052cc',
+              'brand-secondary': '#172b4d',
+              'brand-bg-dark': '#0f172a',
+              'brand-bg-light': '#1e293b',
+              'brand-text': '#e2e8f0',
+              'brand-text-secondary': '#94a3b8',
+            },
+          },
+        },
+      }
+    </script>
+    <script src="https://unpkg.com/pdfjs-dist@4.4.168/build/pdf.min.mjs" type="module"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-dropzone": "https://aistudiocdn.com/react-dropzone@^14.3.8"
+  }
+}
+</script>
+<!-- This script will translate TSX code for the browser -->
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+  <body class="bg-brand-bg-dark text-brand-text">
+    <div id="root"></div>
+    <!-- The presets tell Babel how to translate TypeScript and React's JSX -->
+    <script type="text/babel" data-presets="typescript,react" src="/index.tsx"></script>
+  </body>
+</html>
